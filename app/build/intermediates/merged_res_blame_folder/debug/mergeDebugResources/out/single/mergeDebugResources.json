@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_item_top_guru.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/item_top_guru.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/navigation_nav_graph.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_location.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_item_guru.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/item_guru.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_bg_wall_of_fame.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/bg_wall_of_fame.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_calendar.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_trophy.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_trophy.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_bg_welcome_card.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/bg_welcome_card.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_bg_stat_card.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/bg_stat_card.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_guru_profile.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_guru_profile.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_item_session.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/item_session.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_home.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_appreciation.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_search.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_time.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_time.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_search.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_appreciation.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_item_appreciation.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/item_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_activity_main.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_home.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/drawable_ic_guru_placeholder.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/drawable/ic_guru_placeholder.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_calendar.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-debug-50:/layout_fragment_guru_detail.xml.flat",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_guru_detail.xml"
+    }
+]

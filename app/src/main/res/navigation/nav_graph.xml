@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nimmaguru.fragments.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_search"
+            app:destination="@id/searchFragment" />
+        <action
+            android:id="@+id/action_home_to_calendar"
+            app:destination="@id/calendarFragment" />
+        <action
+            android:id="@+id/action_home_to_appreciation"
+            app:destination="@id/appreciationFragment" />
+        <action
+            android:id="@+id/action_home_to_guruDetail"
+            app:destination="@id/guruDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.nimmaguru.fragments.SearchFragment"
+        android:label="Find a Guru"
+        tools:layout="@layout/fragment_search">
+        <action
+            android:id="@+id/action_search_to_guruDetail"
+            app:destination="@id/guruDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="com.nimmaguru.fragments.CalendarFragment"
+        android:label="Class Calendar"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/appreciationFragment"
+        android:name="com.nimmaguru.fragments.AppreciationFragment"
+        android:label="Thank You"
+        tools:layout="@layout/fragment_appreciation" />
+
+    <fragment
+        android:id="@+id/guruDetailFragment"
+        android:name="com.nimmaguru.fragments.GuruDetailFragment"
+        android:label="Guru Profile"
+        tools:layout="@layout/fragment_guru_detail">
+        <argument
+            android:name="guruId"
+            app:argType="integer"
+            android:defaultValue="0" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/guruProfileFragment"
+        android:name="com.nimmaguru.fragments.GuruProfileFragment"
+        android:label="Guru Profile Edit"
+        tools:layout="@layout/fragment_guru_profile" />
+
+</navigation>

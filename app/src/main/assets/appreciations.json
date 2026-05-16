@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "guruId": 1,
+    "guruName": "Ramesh Kulkarni",
+    "studentName": "Akash Kumar",
+    "message": "Ramesh sir made algebra so easy! I scored 95 in my math exam thanks to his weekend classes. He explains with so much patience.",
+    "date": "2026-05-10",
+    "skill": "Mathematics"
+  },
+  {
+    "id": 2,
+    "guruId": 2,
+    "guruName": "Savitri Devi",
+    "studentName": "Priya Sharma",
+    "message": "Savitri madam's Kannada class is the best! She teaches grammar through stories and songs. I love attending every Saturday.",
+    "date": "2026-05-08",
+    "skill": "Kannada"
+  },
+  {
+    "id": 3,
+    "guruId": 6,
+    "guruName": "Parvathi Amma",
+    "studentName": "Meera Nair",
+    "message": "Parvathi ajji taught me my first raga. Her Sunday morning music class is the highlight of my week. Thank you so much!",
+    "date": "2026-05-12",
+    "skill": "Music"
+  },
+  {
+    "id": 4,
+    "guruId": 4,
+    "guruName": "Dr. Lakshmi Narayan",
+    "studentName": "Rahul Gowda",
+    "message": "The nature walk with Lakshmi ma'am was amazing. I learned to identify 20 different plants! Science is so much fun with her.",
+    "date": "2026-05-09",
+    "skill": "Science"
+  },
+  {
+    "id": 5,
+    "guruId": 3,
+    "guruName": "Venkatesh Gowda",
+    "studentName": "Kiran Babu",
+    "message": "Venkatesh ajja taught me how to make a wooden shelf with my own hands. I am proud of what I built. Best guru ever!",
+    "date": "2026-05-11",
+    "skill": "Carpentry"
+  },
+  {
+    "id": 6,
+    "guruId": 5,
+    "guruName": "Suresh Acharya",
+    "studentName": "Deepa Rao",
+    "message": "Suresh sir's math tips for board exams are gold. My problem-solving speed improved so much after just two sessions.",
+    "date": "2026-05-07",
+    "skill": "Mathematics"
+  },
+  {
+    "id": 7,
+    "guruId": 2,
+    "guruName": "Savitri Devi",
+    "studentName": "Anil Kumar",
+    "message": "I was afraid of English but Savitri madam gave me confidence to speak. Now I can introduce myself in English fluently!",
+    "date": "2026-05-13",
+    "skill": "English"
+  },
+  {
+    "id": 8,
+    "guruId": 1,
+    "guruName": "Ramesh Kulkarni",
+    "studentName": "Suma Patil",
+    "message": "Ramesh sir is the best math teacher. He uses real-life examples to teach formulas. Thank you for your seva, sir!",
+    "date": "2026-05-06",
+    "skill": "Mathematics"
+  }
+]

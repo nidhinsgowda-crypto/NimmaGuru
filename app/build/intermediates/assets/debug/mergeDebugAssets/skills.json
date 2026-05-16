@@ -1,0 +1,14 @@
+[
+  { "name": "Mathematics", "icon": "ic_math", "category": "Academic" },
+  { "name": "Science", "icon": "ic_science", "category": "Academic" },
+  { "name": "Kannada", "icon": "ic_language", "category": "Language" },
+  { "name": "English", "icon": "ic_language", "category": "Language" },
+  { "name": "History", "icon": "ic_history", "category": "Academic" },
+  { "name": "Carpentry", "icon": "ic_carpentry", "category": "Vocational" },
+  { "name": "Woodwork", "icon": "ic_carpentry", "category": "Vocational" },
+  { "name": "Biology", "icon": "ic_science", "category": "Academic" },
+  { "name": "Environment", "icon": "ic_environment", "category": "Academic" },
+  { "name": "Computer Basics", "icon": "ic_computer", "category": "Technical" },
+  { "name": "Music", "icon": "ic_music", "category": "Arts" },
+  { "name": "Sanskrit", "icon": "ic_language", "category": "Language" }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/item_session.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/item_session.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_appreciation.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_calendar.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_home.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/item_appreciation.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/item_appreciation.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_guru_profile.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_guru_profile.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/item_top_guru.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/item_top_guru.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_guru_detail.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_guru_detail.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/item_guru.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/item_guru.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-mergeDebugResources-49:/layout/fragment_search.xml",
+        "source": "com.nimmaguru.app-main-52:/layout/fragment_search.xml"
+    }
+]
